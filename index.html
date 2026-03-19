@@ -45,8 +45,8 @@
                     <a href="https://www.google.com/maps/dir/?api=1&destination=Udupi+Ruchi+Circle,+Sapthagiri+Hospital,+Geleyara+Balaga+Layout,+Jalahalli+West,+Bengaluru,+Karnataka" target="_blank" class="btn-secondary" style="color:var(--white); border-color:var(--white);">📍 Directions</a>
                 </div>
                 <div class="trust-indicators">
-                    <a href="#reviews" class="trust-badge" style="color:white; text-decoration:none;"><i class="fas fa-star" style="color:#FFD700;"></i> 4.6 Rating</a>
-                    <a href="#reviews" class="trust-badge" style="color:white; text-decoration:none;"><i class="fas fa-comment-dots"></i> 2600+ Reviews</a>
+                    <a onclick="document.getElementById('ratingModal').showModal()" class="trust-badge" style="color:white; cursor:pointer; text-decoration:none;"><i class="fas fa-star" style="color:#FFD700;"></i> 4.2 Rating</a>
+                    <a href="#reviews" class="trust-badge" style="color:white; text-decoration:none;"><i class="fas fa-comment-dots"></i> 2622 Reviews</a>
                     <a href="#menu" class="trust-badge" style="color:white; text-decoration:none;"><i class="fas fa-wallet"></i> ₹1–200 Affordable</a>
                 </div>
             </div>
@@ -307,6 +307,30 @@
         <a href="https://www.google.com/maps/dir/?api=1&destination=Udupi+Ruchi+Circle,+Sapthagiri+Hospital,+Geleyara+Balaga+Layout,+Jalahalli+West,+Bengaluru,+Karnataka" target="_blank"><i class="fas fa-map-marker-alt"></i> Directions</a>
         <a href="#menu"><i class="fas fa-utensils"></i> Menu</a>
     </div>
+
+    <dialog id="ratingModal" class="rating-modal">
+        <span class="close-modal" onclick="document.getElementById('ratingModal').close()" title="Close">&times;</span>
+        <h2 style="font-family: var(--font-body); font-size: 1.5rem; color: var(--primary-color); margin-bottom:0;">Review summary</h2>
+        <div class="rating-flex">
+            <div class="rating-big">
+                <div class="score">4.2</div>
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                <div class="count">2,622 reviews</div>
+            </div>
+            <div class="rating-bars">
+                <div class="bar-row"><span>5</span><div class="bar"><div class="fill" style="width:65%;"></div></div></div>
+                <div class="bar-row"><span>4</span><div class="bar"><div class="fill" style="width:25%;"></div></div></div>
+                <div class="bar-row"><span>3</span><div class="bar"><div class="fill" style="width:6%;"></div></div></div>
+                <div class="bar-row"><span>2</span><div class="bar"><div class="fill" style="width:2%;"></div></div></div>
+                <div class="bar-row"><span>1</span><div class="bar"><div class="fill" style="width:2%;"></div></div></div>
+            </div>
+        </div>
+        <div class="snippet-reviews mt-4">
+            <p>"Food quality : 8/10 Service : 8/10 Ambiance : 7/10 Price : worth : 8/10"</p>
+            <p>"Good place to have authentic South Indian dishes in breakfast.."</p>
+            <p>"4 seater Tables are very small... plates of people touch each other."</p>
+        </div>
+    </dialog>
 
     <script src="js/script.js"></script>
 </body>
